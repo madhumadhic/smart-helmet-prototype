@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Helmet Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>Smart Helmet Dashboard</h1>
+      <p>Accident Detection and Emergency Response Monitoring</p>
+    </div>
+    <div class="hero-badge">Prototype</div>
+  </header>
+
+  <main class="container">
+    <section class="grid top-grid">
+      <div class="card stat-card">
+        <h3>Total Alerts</h3>
+        <p id="totalAlerts">0</p>
+      </div>
+      <div class="card stat-card">
+        <h3>Emergency Alerts</h3>
+        <p id="emergencyAlerts">0</p>
+      </div>
+      <div class="card stat-card">
+        <h3>Resolved Cases</h3>
+        <p id="resolvedCases">0</p>
+      </div>
+    </section>
+
+    <section class="grid main-grid">
+      <div class="card">
+        <h2>Simulate Accident Alert</h2>
+        <form id="accidentForm">
+          <div class="form-grid">
+            <input type="text" id="helmetId" placeholder="Helmet ID" value="Helmet-01" required />
+            <input type="text" id="riderName" placeholder="Rider Name" value="Demo Rider" required />
+            <input type="number" id="impactValue" placeholder="Impact Value" step="0.1" value="18.5" required />
+            <input type="text" id="locationName" placeholder="Location Name" value="Trichy, Tamil Nadu" required />
+            <input type="number" id="latitude" placeholder="Latitude" step="any" value="10.7905" required />
+            <input type="number" id="longitude" placeholder="Longitude" step="any" value="78.7047" required />
+          </div>
+
+          <div class="button-row">
+            <button type="submit" class="primary-btn">Send Accident Alert</button>
+            <button type="button" id="demoBtn" class="secondary-btn">Add Demo Data</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>System Status</h2>
+        <div class="status-list">
+          <div class="status-item">
+            <span>Helmet Sensor</span>
+            <strong class="ok">Connected</strong>
+          </div>
+          <div class="status-item">
+            <span>GPS Module</span>
+            <strong class="ok">Active</strong>
+          </div>
+          <div class="status-item">
+            <span>Emergency API</span>
+            <strong class="ok">Running</strong>
+          </div>
+          <div class="status-item">
+            <span>Backend Server</span>
+            <strong class="ok">Online</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Recent Accident Alerts</h2>
+        <button id="refreshBtn" class="secondary-btn small-btn">Refresh</button>
+      </div>
+      <div id="accidentList" class="alert-list">
+        <p class="empty-text">No accident alerts yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

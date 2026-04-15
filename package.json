@@ -1,0 +1,13 @@
+{
+  "name": "smart-helmet-prototype",
+  "version": "1.0.0",
+  "description": "Smart Helmet for Accident Detection and Emergency Alert",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0"
+  }
+}
